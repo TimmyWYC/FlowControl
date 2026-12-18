@@ -14,6 +14,7 @@ namespace FlowControl
                     Welcome to the main menu.
                     Enter the number next to an option to continue.
                     1: Check the ticket prices at the local cinema.
+                    2: Check the ticket price for an entire group.
                     0: Exit.
                     """);
 
@@ -22,9 +23,10 @@ namespace FlowControl
                 switch (input)
                 {
                     case "1":
-                        Console.WriteLine("Input your age: ");
-                        int age = int.Parse(Console.ReadLine());
-                        Console.WriteLine($"Your ticket price is {TicketPrice.GetPrice(age)}kr");
+                        Console.WriteLine($"Your ticket price is {TicketPrice.GetPrice()}kr");
+                        break;
+                    case "2":
+                        Console.WriteLine($"Your total ticket price is {TicketPrice.GetGroupPrice()}kr");
                         break;
                     case "0":
                         Environment.Exit(0);
