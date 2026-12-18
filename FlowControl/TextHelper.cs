@@ -22,6 +22,7 @@
                 string input = Console.ReadLine() ?? "";
                 string[] splitWords = input.Split(' ');
 
+                //check if there is at least 3 words in the string input
                 if (splitWords.Length >= 3)
                 {
                     Console.WriteLine($"{splitWords[2]}");

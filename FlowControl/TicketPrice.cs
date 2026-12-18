@@ -9,6 +9,7 @@
             do
             {
                 Console.WriteLine("Input your age: ");
+                // try to parse input and if the string is a int and not negative then leave the loop
                 isValid = int.TryParse(Console.ReadLine(), out age);
             }
             while (!isValid || age < 0);
@@ -28,6 +29,7 @@
             do
             {
                 Console.WriteLine("Input total number of people: ");
+                // try to parse input and if the string is a int and the groupSize is at least 2 people then leave the loop
                 isValid = int.TryParse(Console.ReadLine(), out groupSize);
             }
             while (!isValid || groupSize < 2);

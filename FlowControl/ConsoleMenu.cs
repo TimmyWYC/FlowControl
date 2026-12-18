@@ -4,12 +4,14 @@ namespace FlowControl
 {
     public class ConsoleMenu
     {
+        //make a running condition
         private bool _running = true;
         
         public void Run()
         {
             while (_running)
             {
+                //write out the options of the app
                 Console.WriteLine("""
                     Welcome to the main menu.
                     Enter the number next to an option to continue.
@@ -22,6 +24,7 @@ namespace FlowControl
 
                 string input = Console.ReadLine() ?? "";
 
+                // input handler that call different functions to do the work
                 switch (input)
                 {
                     case "1":
