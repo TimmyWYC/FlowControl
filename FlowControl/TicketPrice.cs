@@ -5,13 +5,13 @@
         public static int GetPrice()
         {
             int age = 0;
-
+            bool isValid = false;
             do
             {
                 Console.WriteLine("Input your age: ");
-                age = int.Parse(Console.ReadLine() ?? "");
+                isValid = int.TryParse(Console.ReadLine(), out age);
             }
-            while (age < 0);
+            while (!isValid || age < 0);
 
             if (age < 5 || age > 100) return 0;
             if (age < 20) return 80;
@@ -24,8 +24,13 @@
         {
             int groupSize = 0;
             int sum = 0;
-            Console.WriteLine("Input total number of people: ");
-            groupSize = int.Parse(Console.ReadLine() ?? "");
+            bool isValid = false;
+            do
+            {
+                Console.WriteLine("Input total number of people: ");
+                isValid = int.TryParse(Console.ReadLine(), out groupSize);
+            }
+            while (!isValid || groupSize < 2);
             for (int i = 0; i < groupSize; i++)
             {
                 sum += GetPrice();
