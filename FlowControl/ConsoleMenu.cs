@@ -16,10 +16,11 @@ namespace FlowControl
                     1: Check the ticket prices at the local cinema.
                     2: Check the ticket price for an entire group.
                     3: Write a word 10 times.
+                    4: Write the third word.
                     0: Exit.
                     """);
 
-                string input = Console.ReadLine();
+                string input = Console.ReadLine() ?? "";
 
                 switch (input)
                 {
@@ -31,6 +32,9 @@ namespace FlowControl
                         break;
                     case "3":
                         TextHelper.RepeatWordTenTimes();
+                        break;
+                    case "4":
+                        TextHelper.PrintTheThirdWord();
                         break;
                     case "0":
                         Environment.Exit(0);

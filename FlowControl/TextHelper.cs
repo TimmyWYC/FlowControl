@@ -5,7 +5,7 @@
         internal static void RepeatWordTenTimes()
         {
             Console.WriteLine("Input a word");
-            string input = Console.ReadLine();
+            string input = Console.ReadLine() ?? "";
             string word = input.Trim().Split(' ')[0];
 
             for (int i = 0; i < 10; i++)
@@ -14,5 +14,23 @@
             }
             Console.WriteLine();
         }
+        internal static void PrintTheThirdWord()
+        {
+            while (true)
+            {
+                Console.WriteLine("Input at least 3 words");
+                string input = Console.ReadLine() ?? "";
+                string[] splitWords = input.Split(' ');
+
+                if (splitWords.Length >= 3)
+                {
+                    Console.WriteLine($"{splitWords[2]}");
+                    return;
+                }
+
+                Console.WriteLine("Wrong input.");
+            }
+        }
+
     }
 }
