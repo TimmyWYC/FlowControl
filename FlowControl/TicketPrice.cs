@@ -18,10 +18,11 @@
             int sum = 0;
             Console.WriteLine("Input total number of people: ");
             groupSize = int.Parse(Console.ReadLine());
-            for (int i = 0; i < groupSize; i++) 
-            { 
+            for (int i = 0; i < groupSize; i++)
+            {
                 sum += GetPrice();
             }
+            Console.WriteLine($"Total number of people: {groupSize}");
             return sum;
         }
 
