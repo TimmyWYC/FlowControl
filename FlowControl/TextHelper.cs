@@ -20,7 +20,7 @@
             {
                 Console.WriteLine("Input at least 3 words");
                 string input = Console.ReadLine() ?? "";
-                string[] splitWords = input.Split(' ');
+                string[] splitWords = input.Trim().Split(' ');
 
                 //check if there is at least 3 words in the string input
                 if (splitWords.Length >= 3)
