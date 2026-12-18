@@ -15,6 +15,7 @@ namespace FlowControl
                     Enter the number next to an option to continue.
                     1: Check the ticket prices at the local cinema.
                     2: Check the ticket price for an entire group.
+                    3: Write a word 10 times.
                     0: Exit.
                     """);
 
@@ -27,6 +28,9 @@ namespace FlowControl
                         break;
                     case "2":
                         Console.WriteLine($"Your total ticket price is {TicketPrice.GetGroupPrice()}kr");
+                        break;
+                    case "3":
+                        TextHelper.RepeatWordTenTimes();
                         break;
                     case "0":
                         Environment.Exit(0);
