@@ -4,9 +4,17 @@
     {
         public static int GetPrice()
         {
-            Console.WriteLine("Input your age: ");
-            int age = int.Parse(Console.ReadLine() ?? "");
+            int age = 0;
 
+            do
+            {
+                Console.WriteLine("Input your age: ");
+                age = int.Parse(Console.ReadLine() ?? "");
+            }
+            while (age < 0);
+
+            if (age < 5 || age > 100) return 0;
+            if (age < 20) return 80;
             if (age < 20) return 80;
             if (age > 64) return 90;
             return 120;
